@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>art_description_root->[physical_description_root_westerado]</li>
+    <li>physical_description_root_westerado->This weapon is engraved with a [depiction] of [image_westerado]. [desc_sentence_group_westerado]</li>
+    <li>physical_description_root_westerado->This weapon bears a [depiction] of [image_westerado]. [desc_sentence_group_westerado]</li>
+    <li>physical_description_root_westerado->An engraving on this weapon [depicts] [image_westerado]. [desc_sentence_group_westerado]</li>
+  -->
+  <ArtDescription_WeaponGun_Westerado.rulePack.rulesStrings>
+    <li>art_description_root->[physical_description_root_westerado]</li>
+    <li>physical_description_root_westerado->This weapon is engraved with a [depiction] of [image_westerado]. [desc_sentence_group_westerado]</li>
+    <li>physical_description_root_westerado->This weapon bears a [depiction] of [image_westerado]. [desc_sentence_group_westerado]</li>
+    <li>physical_description_root_westerado->An engraving on this weapon [depicts] [image_westerado]. [desc_sentence_group_westerado]</li>
+  </ArtDescription_WeaponGun_Westerado.rulePack.rulesStrings>
+</LanguageData>

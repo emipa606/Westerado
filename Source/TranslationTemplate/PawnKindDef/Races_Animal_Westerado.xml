@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: badger -->
+  <Badger_Westerado.label>badger</Badger_Westerado.label>
+  <!-- EN: bison -->
+  <Bison_Westerado.label>bison</Bison_Westerado.label>
+  <!-- EN: bison cow -->
+  <Bison_Westerado.labelFemale>bison cow</Bison_Westerado.labelFemale>
+  <!-- EN: bison bull -->
+  <Bison_Westerado.labelMale>bison bull</Bison_Westerado.labelMale>
+  <!-- EN: bisons -->
+  <Bison_Westerado.labelPlural>bisons</Bison_Westerado.labelPlural>
+  <!-- EN: bison calf -->
+  <Bison_Westerado.lifeStages.bison_calf.label>bison calf</Bison_Westerado.lifeStages.bison_calf.label>
+  <!-- EN: bison calves -->
+  <Bison_Westerado.lifeStages.bison_calf.labelPlural>bison calves</Bison_Westerado.lifeStages.bison_calf.labelPlural>
+  <!-- EN: black donkey -->
+  <BlackDonkey_Westerado.label>black donkey</BlackDonkey_Westerado.label>
+  <!-- EN: black jenny -->
+  <BlackDonkey_Westerado.labelFemale>black jenny</BlackDonkey_Westerado.labelFemale>
+  <!-- EN: black donkey foal -->
+  <BlackDonkey_Westerado.lifeStages.black_donkey_foal.label>black donkey foal</BlackDonkey_Westerado.lifeStages.black_donkey_foal.label>
+  <!-- EN: black donkey foals -->
+  <BlackDonkey_Westerado.lifeStages.black_donkey_foal.labelPlural>black donkey foals</BlackDonkey_Westerado.lifeStages.black_donkey_foal.labelPlural>
+  <!-- EN: brown donkey -->
+  <BrownDonkey_Westerado.label>brown donkey</BrownDonkey_Westerado.label>
+  <!-- EN: brown jenny -->
+  <BrownDonkey_Westerado.labelFemale>brown jenny</BrownDonkey_Westerado.labelFemale>
+  <!-- EN: brown donkey  foal -->
+  <BrownDonkey_Westerado.lifeStages.brown_donkey_foal.label>brown donkey  foal</BrownDonkey_Westerado.lifeStages.brown_donkey_foal.label>
+  <!-- EN: brown donkey foals -->
+  <BrownDonkey_Westerado.lifeStages.brown_donkey_foal.labelPlural>brown donkey foals</BrownDonkey_Westerado.lifeStages.brown_donkey_foal.labelPlural>
+  <!-- EN: coyote -->
+  <Coyote_Westerado.label>coyote</Coyote_Westerado.label>
+  <!-- EN: coyote puppy -->
+  <Coyote_Westerado.lifeStages.coyote_puppy.label>coyote puppy</Coyote_Westerado.lifeStages.coyote_puppy.label>
+  <!-- EN: coyote puppies -->
+  <Coyote_Westerado.lifeStages.coyote_puppy.labelPlural>coyote puppies</Coyote_Westerado.lifeStages.coyote_puppy.labelPlural>
+  <!-- EN: wapiti -->
+  <Elk_Westerado.label>wapiti</Elk_Westerado.label>
+  <!-- EN: wapiti -->
+  <Elk_Westerado.labelPlural>wapiti</Elk_Westerado.labelPlural>
+  <!-- EN: wapiti calf -->
+  <Elk_Westerado.lifeStages.wapiti_calf.label>wapiti calf</Elk_Westerado.lifeStages.wapiti_calf.label>
+  <!-- EN: wapiti calves -->
+  <Elk_Westerado.lifeStages.wapiti_calf.labelPlural>wapiti calves</Elk_Westerado.lifeStages.wapiti_calf.labelPlural>
+  <!-- EN: gila monster -->
+  <GilaMonster_Westerado.label>gila monster</GilaMonster_Westerado.label>
+  <!-- EN: grey donkey -->
+  <GreyDonkey_Westerado.label>grey donkey</GreyDonkey_Westerado.label>
+  <!-- EN: grey jenny -->
+  <GreyDonkey_Westerado.labelFemale>grey jenny</GreyDonkey_Westerado.labelFemale>
+  <!-- EN: grey donkey foal -->
+  <GreyDonkey_Westerado.lifeStages.grey_donkey_foal.label>grey donkey foal</GreyDonkey_Westerado.lifeStages.grey_donkey_foal.label>
+  <!-- EN: grey donkey foals -->
+  <GreyDonkey_Westerado.lifeStages.grey_donkey_foal.labelPlural>grey donkey foals</GreyDonkey_Westerado.lifeStages.grey_donkey_foal.labelPlural>
+  <!-- EN: moose -->
+  <Moose_Westerado.label>moose</Moose_Westerado.label>
+  <!-- EN: moose -->
+  <Moose_Westerado.labelPlural>moose</Moose_Westerado.labelPlural>
+  <!-- EN: moose calf -->
+  <Moose_Westerado.lifeStages.moose_calf.label>moose calf</Moose_Westerado.lifeStages.moose_calf.label>
+  <!-- EN: moose calves -->
+  <Moose_Westerado.lifeStages.moose_calf.labelPlural>moose calves</Moose_Westerado.lifeStages.moose_calf.labelPlural>
+  <!-- EN: rattlesnake -->
+  <Rattlesnake_Westerado.label>rattlesnake</Rattlesnake_Westerado.label>
+</LanguageData>

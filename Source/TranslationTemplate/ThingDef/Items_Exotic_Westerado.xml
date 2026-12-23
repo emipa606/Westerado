@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: bison horn -->
+  <BisonHorn_Westerado.label>bison horn</BisonHorn_Westerado.label>
+  <!-- EN: A bison's horn. It is quite durable and very valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <BisonHorn_Westerado.description>A bison's horn. It is quite durable and very valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</BisonHorn_Westerado.description>
+  <!-- EN: bison horn -->
+  <BisonHorn_Westerado.stuffProps.stuffAdjective>bison horn</BisonHorn_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <BisonHorn_Westerado.tools.point.label>point</BisonHorn_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <BisonHorn_Westerado.tools.base.label>base</BisonHorn_Westerado.tools.base.label>
+  <!-- EN: boar tusk -->
+  <BoarTusk_Westerado.label>boar tusk</BoarTusk_Westerado.label>
+  <!-- EN: A boar's tusk. It is very durable but not very valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <BoarTusk_Westerado.description>A boar's tusk. It is very durable but not very valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</BoarTusk_Westerado.description>
+  <!-- EN: boar tusk -->
+  <BoarTusk_Westerado.stuffProps.stuffAdjective>boar tusk</BoarTusk_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <BoarTusk_Westerado.tools.point.label>point</BoarTusk_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <BoarTusk_Westerado.tools.base.label>base</BoarTusk_Westerado.tools.base.label>
+  <!-- EN: caribou antler -->
+  <CaribouAntler_Westerado.label>caribou antler</CaribouAntler_Westerado.label>
+  <!-- EN: A caribou's antler. It is durable and reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <CaribouAntler_Westerado.description>A caribou's antler. It is durable and reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</CaribouAntler_Westerado.description>
+  <!-- EN: caribou antler -->
+  <CaribouAntler_Westerado.stuffProps.stuffAdjective>caribou antler</CaribouAntler_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <CaribouAntler_Westerado.tools.point.label>point</CaribouAntler_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <CaribouAntler_Westerado.tools.base.label>base</CaribouAntler_Westerado.tools.base.label>
+  <!-- EN: deer antler -->
+  <DeerAntler_Westerado.label>deer antler</DeerAntler_Westerado.label>
+  <!-- EN: A buck's antler. It is very durable but reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <DeerAntler_Westerado.description>A buck's antler. It is very durable but reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</DeerAntler_Westerado.description>
+  <!-- EN: deer antler -->
+  <DeerAntler_Westerado.stuffProps.stuffAdjective>deer antler</DeerAntler_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <DeerAntler_Westerado.tools.point.label>point</DeerAntler_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <DeerAntler_Westerado.tools.base.label>base</DeerAntler_Westerado.tools.base.label>
+  <!-- EN: elk antler -->
+  <ElkAntler_Westerado.label>elk antler</ElkAntler_Westerado.label>
+  <!-- EN: An elk's antler. It is very durable and reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <ElkAntler_Westerado.description>An elk's antler. It is very durable and reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</ElkAntler_Westerado.description>
+  <!-- EN: elk antler -->
+  <ElkAntler_Westerado.stuffProps.stuffAdjective>elk antler</ElkAntler_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <ElkAntler_Westerado.tools.point.label>point</ElkAntler_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <ElkAntler_Westerado.tools.base.label>base</ElkAntler_Westerado.tools.base.label>
+  <!-- EN: gazelle horn -->
+  <GazelleHorn_Westerado.label>gazelle horn</GazelleHorn_Westerado.label>
+  <!-- EN: A gazelle's horn. It is very durable and reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <GazelleHorn_Westerado.description>A gazelle's horn. It is very durable and reasonably valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</GazelleHorn_Westerado.description>
+  <!-- EN: gazelle horn -->
+  <GazelleHorn_Westerado.stuffProps.stuffAdjective>gazelle horn</GazelleHorn_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <GazelleHorn_Westerado.tools.point.label>point</GazelleHorn_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <GazelleHorn_Westerado.tools.base.label>base</GazelleHorn_Westerado.tools.base.label>
+  <!-- EN: ibex horn -->
+  <IbexHorn_Westerado.label>ibex horn</IbexHorn_Westerado.label>
+  <!-- EN: An ibex's horn. It is very durable but not valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <IbexHorn_Westerado.description>An ibex's horn. It is very durable but not valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</IbexHorn_Westerado.description>
+  <!-- EN: ibex horn -->
+  <IbexHorn_Westerado.stuffProps.stuffAdjective>ibex horn</IbexHorn_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <IbexHorn_Westerado.tools.point.label>point</IbexHorn_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <IbexHorn_Westerado.tools.base.label>base</IbexHorn_Westerado.tools.base.label>
+  <!-- EN: moose antler -->
+  <MooseAntler_Westerado.label>moose antler</MooseAntler_Westerado.label>
+  <!-- EN: A moose's antler. It is very durable and quite valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <MooseAntler_Westerado.description>A moose's antler. It is very durable and quite valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</MooseAntler_Westerado.description>
+  <!-- EN: moose antler -->
+  <MooseAntler_Westerado.stuffProps.stuffAdjective>moose antler</MooseAntler_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <MooseAntler_Westerado.tools.point.label>point</MooseAntler_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <MooseAntler_Westerado.tools.base.label>base</MooseAntler_Westerado.tools.base.label>
+  <!-- EN: rhinoceros horn -->
+  <RhinoHorn_Westerado.label>rhinoceros horn</RhinoHorn_Westerado.label>
+  <!-- EN: A rhinoceros's horn. It is extremely durable and very valuable. While somewhat unwieldy as a melee weapon, it can still be deadly. -->
+  <RhinoHorn_Westerado.description>A rhinoceros's horn. It is extremely durable and very valuable. While somewhat unwieldy as a melee weapon, it can still be deadly.</RhinoHorn_Westerado.description>
+  <!-- EN: rhino horn -->
+  <RhinoHorn_Westerado.stuffProps.stuffAdjective>rhino horn</RhinoHorn_Westerado.stuffProps.stuffAdjective>
+  <!-- EN: point -->
+  <RhinoHorn_Westerado.tools.point.label>point</RhinoHorn_Westerado.tools.point.label>
+  <!-- EN: base -->
+  <RhinoHorn_Westerado.tools.base.label>base</RhinoHorn_Westerado.tools.base.label>
+</LanguageData>

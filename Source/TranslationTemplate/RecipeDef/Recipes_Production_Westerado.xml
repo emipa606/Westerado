@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: pan for gold -->
+  <PanForGold_Westerado.label>pan for gold</PanForGold_Westerado.label>
+  <!-- EN: Use a pan to sift through mud and silt for gold. -->
+  <PanForGold_Westerado.description>Use a pan to sift through mud and silt for gold.</PanForGold_Westerado.description>
+  <!-- EN: Panning for gold. -->
+  <PanForGold_Westerado.jobString>Panning for gold.</PanForGold_Westerado.jobString>
+</LanguageData>

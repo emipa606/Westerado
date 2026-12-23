@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: meteorite generator -->
+  <MeteoriteGenerator.label>meteorite generator</MeteoriteGenerator.label>
+  <!-- EN: An ancient control unit for a network of weather-control satellites. This device has had certain failsafes bypassed; it is capable of causing a massive sky-rock disturbance, which will generate a meteorite at a chosen location. The weather network will detect this unauthorized intrusion and lock out the device after use, but the meteorite will be left to tumble to the earth normally. -->
+  <MeteoriteGenerator.description>An ancient control unit for a network of weather-control satellites. This device has had certain failsafes bypassed; it is capable of causing a massive sky-rock disturbance, which will generate a meteorite at a chosen location. The weather network will detect this unauthorized intrusion and lock out the device after use, but the meteorite will be left to tumble to the earth normally.</MeteoriteGenerator.description>
+  <!-- EN: meteorite generator -->
+  <MeteoriteGenerator.verbs.Verb_Spawn.label>meteorite generator</MeteoriteGenerator.verbs.Verb_Spawn.label>
+</LanguageData>

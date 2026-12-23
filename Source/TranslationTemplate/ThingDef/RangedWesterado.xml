@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: bolt-action rifle bullet -->
+  <Bullet_BoltActionPistol_Westerado.label>bolt-action rifle bullet</Bullet_BoltActionPistol_Westerado.label>
+  <!-- EN: bolt-action sniper rifle bullet -->
+  <Bullet_BoltActionSniperRifle_Westerado.label>bolt-action sniper rifle bullet</Bullet_BoltActionSniperRifle_Westerado.label>
+  <!-- EN: break-action revolver bullet -->
+  <Bullet_BreakActionRevolver_Westerado.label>break-action revolver bullet</Bullet_BreakActionRevolver_Westerado.label>
+  <!-- EN: break-action shotgun blast -->
+  <Bullet_BreakActionShotgun_Westerado.label>break-action shotgun blast</Bullet_BreakActionShotgun_Westerado.label>
+  <!-- EN: breechblock rifle bullet -->
+  <Bullet_BreechblockRifle_Westerado.label>breechblock rifle bullet</Bullet_BreechblockRifle_Westerado.label>
+  <!-- EN: breechblock sniper rifle bullet -->
+  <Bullet_BreechblockSniperRifle_Westerado.label>breechblock sniper rifle bullet</Bullet_BreechblockSniperRifle_Westerado.label>
+  <!-- EN: broomhandle bullet -->
+  <Bullet_BroomhandlePistol_Westerado.label>broomhandle bullet</Bullet_BroomhandlePistol_Westerado.label>
+  <!-- EN: cattleman bullet -->
+  <Bullet_Cattleman_Westerado.label>cattleman bullet</Bullet_Cattleman_Westerado.label>
+  <!-- EN: coach gun blast -->
+  <Bullet_CoachGun_Westerado.label>coach gun blast</Bullet_CoachGun_Westerado.label>
+  <!-- EN: sawed-off coach gun blast -->
+  <Bullet_CoachGunSawed_Westerado.label>sawed-off coach gun blast</Bullet_CoachGunSawed_Westerado.label>
+  <!-- EN: double-action revolver bullet -->
+  <Bullet_DoubleActionRevolver_Westerado.label>double-action revolver bullet</Bullet_DoubleActionRevolver_Westerado.label>
+  <!-- EN: flintlock pistol bullet -->
+  <Bullet_FlintlockPistol_Westerado.label>flintlock pistol bullet</Bullet_FlintlockPistol_Westerado.label>
+  <!-- EN: harlow's revolver bullet -->
+  <Bullet_HarlowRevolver_Westerado.label>harlow's revolver bullet</Bullet_HarlowRevolver_Westerado.label>
+  <!-- EN: lever-action pistol bullet -->
+  <Bullet_LeverActionPistol_Westerado.label>lever-action pistol bullet</Bullet_LeverActionPistol_Westerado.label>
+  <!-- EN: lever-action shotgun blast -->
+  <Bullet_LeverActionShotgun_Westerado.label>lever-action shotgun blast</Bullet_LeverActionShotgun_Westerado.label>
+  <!-- EN: sawed-off lever-action shotgun blast -->
+  <Bullet_LeverActionShotgunSawed_Westerado.label>sawed-off lever-action shotgun blast</Bullet_LeverActionShotgunSawed_Westerado.label>
+  <!-- EN: mare's leg blast -->
+  <Bullet_MaresLegShotgun_Westerado.label>mare's leg blast</Bullet_MaresLegShotgun_Westerado.label>
+  <!-- EN: musket rifle bullet -->
+  <Bullet_MusketRifle_Westerado.label>musket rifle bullet</Bullet_MusketRifle_Westerado.label>
+  <!-- EN: musket rifle bullet -->
+  <Bullet_MusketRifleDecorated_Westerado.label>musket rifle bullet</Bullet_MusketRifleDecorated_Westerado.label>
+  <!-- EN: rebel revolver bullet -->
+  <Bullet_NavyRevolver_Westerado.label>rebel revolver bullet</Bullet_NavyRevolver_Westerado.label>
+  <!-- EN: percussion pistol bullet -->
+  <Bullet_PercussionPistol_Westerado.label>percussion pistol bullet</Bullet_PercussionPistol_Westerado.label>
+  <!-- EN: percussion revolver bullet -->
+  <Bullet_PercussionRevolver_Westerado.label>percussion revolver bullet</Bullet_PercussionRevolver_Westerado.label>
+  <!-- EN: percussion rifle bullet -->
+  <Bullet_PercussionRifle_Westerado.label>percussion rifle bullet</Bullet_PercussionRifle_Westerado.label>
+  <!-- EN: repeating rifle bullet -->
+  <Bullet_RepeatingRifle_Westerado.label>repeating rifle bullet</Bullet_RepeatingRifle_Westerado.label>
+  <!-- EN: decorated repeating rifle bullet -->
+  <Bullet_RepeatingRifleDecorated_Westerado.label>decorated repeating rifle bullet</Bullet_RepeatingRifleDecorated_Westerado.label>
+  <!-- EN: shotgun blast -->
+  <Bullet_TrenchPumpShotgun_Westerado.label>shotgun blast</Bullet_TrenchPumpShotgun_Westerado.label>
+  <!-- EN: bolt-action pistol -->
+  <Gun_BoltActionPistol_Westerado.label>bolt-action pistol</Gun_BoltActionPistol_Westerado.label>
+  <!-- EN: An ancient pattern bolt-action pistol. Medium range, and low fire rate. -->
+  <Gun_BoltActionPistol_Westerado.description>An ancient pattern bolt-action pistol. Medium range, and low fire rate.</Gun_BoltActionPistol_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_BoltActionPistol_Westerado.tools.stock.label>stock</Gun_BoltActionPistol_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BoltActionPistol_Westerado.tools.barrel.label>barrel</Gun_BoltActionPistol_Westerado.tools.barrel.label>
+  <!-- EN: bolt-action pistol -->
+  <Gun_BoltActionPistol_Westerado.verbs.Verb_Shoot.label>bolt-action pistol</Gun_BoltActionPistol_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: bolt-action sniper rifle -->
+  <Gun_BoltActionSniperRifle_Westerado.label>bolt-action sniper rifle</Gun_BoltActionSniperRifle_Westerado.label>
+  <!-- EN: Ancient pattern bolt-action rifle with sniper optics. Very long range, good accuracy and power, low rate of fire. -->
+  <Gun_BoltActionSniperRifle_Westerado.description>Ancient pattern bolt-action rifle with sniper optics. Very long range, good accuracy and power, low rate of fire.</Gun_BoltActionSniperRifle_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_BoltActionSniperRifle_Westerado.tools.stock.label>stock</Gun_BoltActionSniperRifle_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BoltActionSniperRifle_Westerado.tools.barrel.label>barrel</Gun_BoltActionSniperRifle_Westerado.tools.barrel.label>
+  <!-- EN: bolt-action sniper rifle -->
+  <Gun_BoltActionSniperRifle_Westerado.verbs.Verb_Shoot.label>bolt-action sniper rifle</Gun_BoltActionSniperRifle_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: break-action revolver -->
+  <Gun_BreakActionRevolver_Westerado.label>break-action revolver</Gun_BreakActionRevolver_Westerado.label>
+  <!-- EN: An ancient pattern break-action revolver. It's not very powerful, but has a decent range for a pistol and a relatively quick reload. -->
+  <Gun_BreakActionRevolver_Westerado.description>An ancient pattern break-action revolver. It's not very powerful, but has a decent range for a pistol and a relatively quick reload.</Gun_BreakActionRevolver_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_BreakActionRevolver_Westerado.tools.grip.label>grip</Gun_BreakActionRevolver_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_BreakActionRevolver_Westerado.tools.barrel.label>barrel</Gun_BreakActionRevolver_Westerado.tools.barrel.label>
+  <!-- EN: break-action revolver -->
+  <Gun_BreakActionRevolver_Westerado.verbs.Verb_Shoot.label>break-action revolver</Gun_BreakActionRevolver_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: break-action shotgun -->
+  <Gun_BreakActionShotgun_Westerado.label>break-action shotgun</Gun_BreakActionShotgun_Westerado.label>
+  <!-- EN: An ancient design of double barrelled shotgun that emits a tight-packed spray of pellets. Deadly, but short range, and slow rate of fire. -->
+  <Gun_BreakActionShotgun_Westerado.description>An ancient design of double barrelled shotgun that emits a tight-packed spray of pellets. Deadly, but short range, and slow rate of fire.</Gun_BreakActionShotgun_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_BreakActionShotgun_Westerado.tools.stock.label>stock</Gun_BreakActionShotgun_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BreakActionShotgun_Westerado.tools.barrel.label>barrel</Gun_BreakActionShotgun_Westerado.tools.barrel.label>
+  <!-- EN: break-action shotgun -->
+  <Gun_BreakActionShotgun_Westerado.verbs.Verb_Shoot.label>break-action shotgun</Gun_BreakActionShotgun_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: breechblock rifle -->
+  <Gun_BreechblockRifle_Westerado.label>breechblock rifle</Gun_BreechblockRifle_Westerado.label>
+  <!-- EN: An ancient pattern breech-block rifle. With its long range, and somewhat low fire rate, it is good for the aspiring marksman. -->
+  <Gun_BreechblockRifle_Westerado.description>An ancient pattern breech-block rifle. With its long range, and somewhat low fire rate, it is good for the aspiring marksman.</Gun_BreechblockRifle_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_BreechblockRifle_Westerado.tools.stock.label>stock</Gun_BreechblockRifle_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BreechblockRifle_Westerado.tools.barrel.label>barrel</Gun_BreechblockRifle_Westerado.tools.barrel.label>
+  <!-- EN: breechblock rifle -->
+  <Gun_BreechblockRifle_Westerado.verbs.Verb_Shoot.label>breechblock rifle</Gun_BreechblockRifle_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: breechblock sniper rifle -->
+  <Gun_BreechblockSniperRifle_Westerado.label>breechblock sniper rifle</Gun_BreechblockSniperRifle_Westerado.label>
+  <!-- EN: Ancient pattern breechblock rifle with long-range optics. Long range, good accuracy and power, very low rate of fire. -->
+  <Gun_BreechblockSniperRifle_Westerado.description>Ancient pattern breechblock rifle with long-range optics. Long range, good accuracy and power, very low rate of fire.</Gun_BreechblockSniperRifle_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_BreechblockSniperRifle_Westerado.tools.stock.label>stock</Gun_BreechblockSniperRifle_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_BreechblockSniperRifle_Westerado.tools.barrel.label>barrel</Gun_BreechblockSniperRifle_Westerado.tools.barrel.label>
+  <!-- EN: breechblock sniper rifle -->
+  <Gun_BreechblockSniperRifle_Westerado.verbs.Verb_Shoot.label>breechblock sniper rifle</Gun_BreechblockSniperRifle_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: broomhandle pistol -->
+  <Gun_BroomhandlePistol_Westerado.label>broomhandle pistol</Gun_BroomhandlePistol_Westerado.label>
+  <!-- EN: An ancient pattern blowback-operated self-loading pistol. It lacks stopping power and range, but is quick to fire. -->
+  <Gun_BroomhandlePistol_Westerado.description>An ancient pattern blowback-operated self-loading pistol. It lacks stopping power and range, but is quick to fire.</Gun_BroomhandlePistol_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_BroomhandlePistol_Westerado.tools.grip.label>grip</Gun_BroomhandlePistol_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_BroomhandlePistol_Westerado.tools.barrel.label>barrel</Gun_BroomhandlePistol_Westerado.tools.barrel.label>
+  <!-- EN: broomhandle pistol -->
+  <Gun_BroomhandlePistol_Westerado.verbs.Verb_Shoot.label>broomhandle pistol</Gun_BroomhandlePistol_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: cattleman -->
+  <Gun_Cattleman_Westerado.label>cattleman</Gun_Cattleman_Westerado.label>
+  <!-- EN: An ancient pattern single-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw. -->
+  <Gun_Cattleman_Westerado.description>An ancient pattern single-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw.</Gun_Cattleman_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_Cattleman_Westerado.tools.grip.label>grip</Gun_Cattleman_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_Cattleman_Westerado.tools.barrel.label>barrel</Gun_Cattleman_Westerado.tools.barrel.label>
+  <!-- EN: cattleman -->
+  <Gun_Cattleman_Westerado.verbs.Verb_Shoot.label>cattleman</Gun_Cattleman_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: coach gun -->
+  <Gun_CoachGun_Westerado.label>coach gun</Gun_CoachGun_Westerado.label>
+  <!-- EN: An ancient design of double barrelled shotgun that emits a tight-packed spray of pellets. Deadly, but short range, and slow rate of fire. -->
+  <Gun_CoachGun_Westerado.description>An ancient design of double barrelled shotgun that emits a tight-packed spray of pellets. Deadly, but short range, and slow rate of fire.</Gun_CoachGun_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_CoachGun_Westerado.tools.stock.label>stock</Gun_CoachGun_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_CoachGun_Westerado.tools.barrel.label>barrel</Gun_CoachGun_Westerado.tools.barrel.label>
+  <!-- EN: coach gun -->
+  <Gun_CoachGun_Westerado.verbs.Verb_Shoot.label>coach gun</Gun_CoachGun_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: sawed-off coach gun -->
+  <Gun_CoachGunSawed_Westerado.label>sawed-off coach gun</Gun_CoachGunSawed_Westerado.label>
+  <!-- EN: An ancient design of double barrelled shotgun that emits a tight-packed spray of pellets. Deadly, but short range, and slow rate of fire. Sacrifices accuracy at long range for being more wieldy. -->
+  <Gun_CoachGunSawed_Westerado.description>An ancient design of double barrelled shotgun that emits a tight-packed spray of pellets. Deadly, but short range, and slow rate of fire. Sacrifices accuracy at long range for being more wieldy.</Gun_CoachGunSawed_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_CoachGunSawed_Westerado.tools.stock.label>stock</Gun_CoachGunSawed_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_CoachGunSawed_Westerado.tools.barrel.label>barrel</Gun_CoachGunSawed_Westerado.tools.barrel.label>
+  <!-- EN: sawed-off coach gun -->
+  <Gun_CoachGunSawed_Westerado.verbs.Verb_Shoot.label>sawed-off coach gun</Gun_CoachGunSawed_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: double-action revolver -->
+  <Gun_DoubleActionRevolver_Westerado.label>double-action revolver</Gun_DoubleActionRevolver_Westerado.label>
+  <!-- EN: An ancient pattern double-action revolver. It's not very powerful, but has a decent range for a pistol and has a decent rate of fire. -->
+  <Gun_DoubleActionRevolver_Westerado.description>An ancient pattern double-action revolver. It's not very powerful, but has a decent range for a pistol and has a decent rate of fire.</Gun_DoubleActionRevolver_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_DoubleActionRevolver_Westerado.tools.grip.label>grip</Gun_DoubleActionRevolver_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_DoubleActionRevolver_Westerado.tools.barrel.label>barrel</Gun_DoubleActionRevolver_Westerado.tools.barrel.label>
+  <!-- EN: double-action revolver -->
+  <Gun_DoubleActionRevolver_Westerado.verbs.Verb_Shoot.label>double-action revolver</Gun_DoubleActionRevolver_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: flintlock pistol -->
+  <Gun_FlintlockPistol_Westerado.label>flintlock pistol</Gun_FlintlockPistol_Westerado.label>
+  <!-- EN: Ancient pistol design. Popular with admirals and pirates alike. Good stopping power, but slow to fire and has bad accuracy at range. -->
+  <Gun_FlintlockPistol_Westerado.description>Ancient pistol design. Popular with admirals and pirates alike. Good stopping power, but slow to fire and has bad accuracy at range.</Gun_FlintlockPistol_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_FlintlockPistol_Westerado.tools.grip.label>grip</Gun_FlintlockPistol_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_FlintlockPistol_Westerado.tools.barrel.label>barrel</Gun_FlintlockPistol_Westerado.tools.barrel.label>
+  <!-- EN: flintlock pistol -->
+  <Gun_FlintlockPistol_Westerado.verbs.Verb_Shoot.label>flintlock pistol</Gun_FlintlockPistol_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: harlow's revolver -->
+  <Gun_HarlowRevolver_Westerado.label>harlow's revolver</Gun_HarlowRevolver_Westerado.label>
+  <!-- EN: Allegedely the revolver used by the legendary 'Harlow'. -->
+  <Gun_HarlowRevolver_Westerado.description>Allegedely the revolver used by the legendary 'Harlow'.</Gun_HarlowRevolver_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_HarlowRevolver_Westerado.tools.grip.label>grip</Gun_HarlowRevolver_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_HarlowRevolver_Westerado.tools.barrel.label>barrel</Gun_HarlowRevolver_Westerado.tools.barrel.label>
+  <!-- EN: harlow's revolver -->
+  <Gun_HarlowRevolver_Westerado.verbs.Verb_Shoot.label>harlow's revolver</Gun_HarlowRevolver_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: lever-action pistol -->
+  <Gun_LeverActionPistol_Westerado.label>lever-action pistol</Gun_LeverActionPistol_Westerado.label>
+  <!-- EN: An ancient pattern lever-action pistol. It's not very powerful, but has a decent range for a pistol and has a decent rate of fire. -->
+  <Gun_LeverActionPistol_Westerado.description>An ancient pattern lever-action pistol. It's not very powerful, but has a decent range for a pistol and has a decent rate of fire.</Gun_LeverActionPistol_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_LeverActionPistol_Westerado.tools.grip.label>grip</Gun_LeverActionPistol_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_LeverActionPistol_Westerado.tools.barrel.label>barrel</Gun_LeverActionPistol_Westerado.tools.barrel.label>
+  <!-- EN: lever-action pistol -->
+  <Gun_LeverActionPistol_Westerado.verbs.Verb_Shoot.label>lever-action pistol</Gun_LeverActionPistol_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: lever-action shotgun -->
+  <Gun_LeverActionShotgun_Westerado.label>lever-action shotgun</Gun_LeverActionShotgun_Westerado.label>
+  <!-- EN: An ancient design of lever-action shotgun that emits a tight-packed spray of pellets. Deadly, but short range, decent rate-of-fire. -->
+  <Gun_LeverActionShotgun_Westerado.description>An ancient design of lever-action shotgun that emits a tight-packed spray of pellets. Deadly, but short range, decent rate-of-fire.</Gun_LeverActionShotgun_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_LeverActionShotgun_Westerado.tools.stock.label>stock</Gun_LeverActionShotgun_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_LeverActionShotgun_Westerado.tools.barrel.label>barrel</Gun_LeverActionShotgun_Westerado.tools.barrel.label>
+  <!-- EN: lever-action shotgun -->
+  <Gun_LeverActionShotgun_Westerado.verbs.Verb_Shoot.label>lever-action shotgun</Gun_LeverActionShotgun_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: sawed-off lever-action shotgun -->
+  <Gun_LeverActionShotgunSawed_Westerado.label>sawed-off lever-action shotgun</Gun_LeverActionShotgunSawed_Westerado.label>
+  <!-- EN: An ancient design of lever-action shotgun that emits a tight-packed spray of pellets. Deadly, but short range, decent rate-of-fire. Sacrifices accuracy at long range for being more wieldy. -->
+  <Gun_LeverActionShotgunSawed_Westerado.description>An ancient design of lever-action shotgun that emits a tight-packed spray of pellets. Deadly, but short range, decent rate-of-fire. Sacrifices accuracy at long range for being more wieldy.</Gun_LeverActionShotgunSawed_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_LeverActionShotgunSawed_Westerado.tools.stock.label>stock</Gun_LeverActionShotgunSawed_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_LeverActionShotgunSawed_Westerado.tools.barrel.label>barrel</Gun_LeverActionShotgunSawed_Westerado.tools.barrel.label>
+  <!-- EN: sawed-off lever-action shotgun -->
+  <Gun_LeverActionShotgunSawed_Westerado.verbs.Verb_Shoot.label>sawed-off lever-action shotgun</Gun_LeverActionShotgunSawed_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: mare's leg shotgun -->
+  <Gun_MaresLegShotgun_Westerado.label>mare's leg shotgun</Gun_MaresLegShotgun_Westerado.label>
+  <!-- EN: An ancient design of lever-action shotgun that emits a tight-packed spray of pellets. Deadly, but short range, decent rate-of-fire. Sacrifices accuracy at long range for being generally awesome. -->
+  <Gun_MaresLegShotgun_Westerado.description>An ancient design of lever-action shotgun that emits a tight-packed spray of pellets. Deadly, but short range, decent rate-of-fire. Sacrifices accuracy at long range for being generally awesome.</Gun_MaresLegShotgun_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_MaresLegShotgun_Westerado.tools.stock.label>stock</Gun_MaresLegShotgun_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_MaresLegShotgun_Westerado.tools.barrel.label>barrel</Gun_MaresLegShotgun_Westerado.tools.barrel.label>
+  <!-- EN: mare's leg shotgun -->
+  <Gun_MaresLegShotgun_Westerado.verbs.Verb_Shoot.label>mare's leg shotgun</Gun_MaresLegShotgun_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: musket rifle -->
+  <Gun_MusketRifle_Westerado.label>musket rifle</Gun_MusketRifle_Westerado.label>
+  <!-- EN: An ancient pattern musket rifle. Has a decent range, but a very low fire rate. When it finds its target it packs quite the punch. -->
+  <Gun_MusketRifle_Westerado.description>An ancient pattern musket rifle. Has a decent range, but a very low fire rate. When it finds its target it packs quite the punch.</Gun_MusketRifle_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_MusketRifle_Westerado.tools.stock.label>stock</Gun_MusketRifle_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_MusketRifle_Westerado.tools.barrel.label>barrel</Gun_MusketRifle_Westerado.tools.barrel.label>
+  <!-- EN: musket rifle -->
+  <Gun_MusketRifle_Westerado.verbs.Verb_Shoot.label>musket rifle</Gun_MusketRifle_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: bayoneted musket rifle -->
+  <Gun_MusketRifleBayonet_Westerado.label>bayoneted musket rifle</Gun_MusketRifleBayonet_Westerado.label>
+  <!-- EN: An ancient pattern musket rifle with a bayonet. Has a decent range, but a very low fire rate. When it finds its target it packs quite the punch. -->
+  <Gun_MusketRifleBayonet_Westerado.description>An ancient pattern musket rifle with a bayonet. Has a decent range, but a very low fire rate. When it finds its target it packs quite the punch.</Gun_MusketRifleBayonet_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_MusketRifleBayonet_Westerado.tools.stock.label>stock</Gun_MusketRifleBayonet_Westerado.tools.stock.label>
+  <!-- EN: bayonet -->
+  <Gun_MusketRifleBayonet_Westerado.tools.bayonet.label>bayonet</Gun_MusketRifleBayonet_Westerado.tools.bayonet.label>
+  <!-- EN: bayoneted musket rifle -->
+  <Gun_MusketRifleBayonet_Westerado.verbs.Verb_Shoot.label>bayoneted musket rifle</Gun_MusketRifleBayonet_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: decorated musket rifle -->
+  <Gun_MusketRifleDecorated_Westerado.label>decorated musket rifle</Gun_MusketRifleDecorated_Westerado.label>
+  <!-- EN: An ancient pattern musket rifle, decorated by First Nation tribes. Has a decent range, but a very low fire rate. When it finds its target it packs quite the punch. -->
+  <Gun_MusketRifleDecorated_Westerado.description>An ancient pattern musket rifle, decorated by First Nation tribes. Has a decent range, but a very low fire rate. When it finds its target it packs quite the punch.</Gun_MusketRifleDecorated_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_MusketRifleDecorated_Westerado.tools.stock.label>stock</Gun_MusketRifleDecorated_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_MusketRifleDecorated_Westerado.tools.barrel.label>barrel</Gun_MusketRifleDecorated_Westerado.tools.barrel.label>
+  <!-- EN: decorated musket rifle -->
+  <Gun_MusketRifleDecorated_Westerado.verbs.Verb_Shoot.label>decorated musket rifle</Gun_MusketRifleDecorated_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: rebel revolver -->
+  <Gun_NavyRevolver_Westerado.label>rebel revolver</Gun_NavyRevolver_Westerado.label>
+  <!-- EN: An ancient pattern single-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw. -->
+  <Gun_NavyRevolver_Westerado.description>An ancient pattern single-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw.</Gun_NavyRevolver_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_NavyRevolver_Westerado.tools.grip.label>grip</Gun_NavyRevolver_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_NavyRevolver_Westerado.tools.barrel.label>barrel</Gun_NavyRevolver_Westerado.tools.barrel.label>
+  <!-- EN: rebel revolver -->
+  <Gun_NavyRevolver_Westerado.verbs.Verb_Shoot.label>rebel revolver</Gun_NavyRevolver_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: percussion pistol -->
+  <Gun_PercussionPistol_Westerado.label>percussion pistol</Gun_PercussionPistol_Westerado.label>
+  <!-- EN: Ancient pistol design. Good stopping power, but slow to fire and has bad accuracy at range. -->
+  <Gun_PercussionPistol_Westerado.description>Ancient pistol design. Good stopping power, but slow to fire and has bad accuracy at range.</Gun_PercussionPistol_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_PercussionPistol_Westerado.tools.grip.label>grip</Gun_PercussionPistol_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_PercussionPistol_Westerado.tools.barrel.label>barrel</Gun_PercussionPistol_Westerado.tools.barrel.label>
+  <!-- EN: percussion pistol -->
+  <Gun_PercussionPistol_Westerado.verbs.Verb_Shoot.label>percussion pistol</Gun_PercussionPistol_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: percussion revolver -->
+  <Gun_PercussionRevolver_Westerado.label>percussion revolver</Gun_PercussionRevolver_Westerado.label>
+  <!-- EN: An ancient pattern percussion-lock revolver. It's quite powerful, has a decent range and is quick on the draw. -->
+  <Gun_PercussionRevolver_Westerado.description>An ancient pattern percussion-lock revolver. It's quite powerful, has a decent range and is quick on the draw.</Gun_PercussionRevolver_Westerado.description>
+  <!-- EN: grip -->
+  <Gun_PercussionRevolver_Westerado.tools.grip.label>grip</Gun_PercussionRevolver_Westerado.tools.grip.label>
+  <!-- EN: barrel -->
+  <Gun_PercussionRevolver_Westerado.tools.barrel.label>barrel</Gun_PercussionRevolver_Westerado.tools.barrel.label>
+  <!-- EN: percussion revolver -->
+  <Gun_PercussionRevolver_Westerado.verbs.Verb_Shoot.label>percussion revolver</Gun_PercussionRevolver_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: percussion rifle -->
+  <Gun_PercussionRifle_Westerado.label>percussion rifle</Gun_PercussionRifle_Westerado.label>
+  <!-- EN: An ancient pattern percussion lock rifle. Decent range, and low fire rate. -->
+  <Gun_PercussionRifle_Westerado.description>An ancient pattern percussion lock rifle. Decent range, and low fire rate.</Gun_PercussionRifle_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_PercussionRifle_Westerado.tools.stock.label>stock</Gun_PercussionRifle_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_PercussionRifle_Westerado.tools.barrel.label>barrel</Gun_PercussionRifle_Westerado.tools.barrel.label>
+  <!-- EN: percussion rifle -->
+  <Gun_PercussionRifle_Westerado.verbs.Verb_Shoot.label>percussion rifle</Gun_PercussionRifle_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: repeating rifle -->
+  <Gun_RepeatingRifle_Westerado.label>repeating rifle</Gun_RepeatingRifle_Westerado.label>
+  <!-- EN: A general-purpose lever-action rifle for field or urban combat. It has good range, decent power, and good accuracy. -->
+  <Gun_RepeatingRifle_Westerado.description>A general-purpose lever-action rifle for field or urban combat. It has good range, decent power, and good accuracy.</Gun_RepeatingRifle_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_RepeatingRifle_Westerado.tools.stock.label>stock</Gun_RepeatingRifle_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_RepeatingRifle_Westerado.tools.barrel.label>barrel</Gun_RepeatingRifle_Westerado.tools.barrel.label>
+  <!-- EN: repeating rifle -->
+  <Gun_RepeatingRifle_Westerado.verbs.Verb_Shoot.label>repeating rifle</Gun_RepeatingRifle_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: decorated repeating rifle -->
+  <Gun_RepeatingRifleDecorated_Westerado.label>decorated repeating rifle</Gun_RepeatingRifleDecorated_Westerado.label>
+  <!-- EN: A general-purpose lever-action rifle for field or urban combat, decorated by First Nation tribes. It has good range, decent power, and good accuracy. -->
+  <Gun_RepeatingRifleDecorated_Westerado.description>A general-purpose lever-action rifle for field or urban combat, decorated by First Nation tribes. It has good range, decent power, and good accuracy.</Gun_RepeatingRifleDecorated_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_RepeatingRifleDecorated_Westerado.tools.stock.label>stock</Gun_RepeatingRifleDecorated_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_RepeatingRifleDecorated_Westerado.tools.barrel.label>barrel</Gun_RepeatingRifleDecorated_Westerado.tools.barrel.label>
+  <!-- EN: decorated repeating rifle -->
+  <Gun_RepeatingRifleDecorated_Westerado.verbs.Verb_Shoot.label>decorated repeating rifle</Gun_RepeatingRifleDecorated_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: trench gun -->
+  <Gun_TrenchPumpShotgun_Westerado.label>trench gun</Gun_TrenchPumpShotgun_Westerado.label>
+  <!-- EN: An ancient design of pump shotgun that emits a tight-packed spray of pellets. Deadly, but short range. -->
+  <Gun_TrenchPumpShotgun_Westerado.description>An ancient design of pump shotgun that emits a tight-packed spray of pellets. Deadly, but short range.</Gun_TrenchPumpShotgun_Westerado.description>
+  <!-- EN: stock -->
+  <Gun_TrenchPumpShotgun_Westerado.tools.stock.label>stock</Gun_TrenchPumpShotgun_Westerado.tools.stock.label>
+  <!-- EN: barrel -->
+  <Gun_TrenchPumpShotgun_Westerado.tools.barrel.label>barrel</Gun_TrenchPumpShotgun_Westerado.tools.barrel.label>
+  <!-- EN: trench gun -->
+  <Gun_TrenchPumpShotgun_Westerado.verbs.Verb_Shoot.label>trench gun</Gun_TrenchPumpShotgun_Westerado.verbs.Verb_Shoot.label>
+</LanguageData>

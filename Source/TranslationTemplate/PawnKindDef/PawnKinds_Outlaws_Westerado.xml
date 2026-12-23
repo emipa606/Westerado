@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: desperado -->
+  <DesperadoPawn_Westerado.label>desperado</DesperadoPawn_Westerado.label>
+  <!-- EN: gunslinger -->
+  <GunslingerPawn_Westerado.label>gunslinger</GunslingerPawn_Westerado.label>
+  <!-- EN: henchman -->
+  <HenchmanPawn_Westerado.label>henchman</HenchmanPawn_Westerado.label>
+  <!-- EN: honcho -->
+  <HonchoPawn_Westerado.label>honcho</HonchoPawn_Westerado.label>
+  <!-- EN: honchos -->
+  <HonchoPawn_Westerado.labelPlural>honchos</HonchoPawn_Westerado.labelPlural>
+  <!-- EN: rustler -->
+  <RustlerPawn_Westerado.label>rustler</RustlerPawn_Westerado.label>
+  <!-- EN: sharpshooter -->
+  <SharpshooterPawn_Westerado.label>sharpshooter</SharpshooterPawn_Westerado.label>
+</LanguageData>

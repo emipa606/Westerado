@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: black bear -->
+  <Bear_BlackBear_Westerado.label>black bear</Bear_BlackBear_Westerado.label>
+  <!-- EN: A large omnivorous mammal adapted for temperate and cold climates. Black bears' thick blubber and fur keeps them warm in winter.\n\nWhile their usual diet consists of fish, berries, honey, and scavenged meat, the black bear is capable of using its massive strength and deadly claws to kill live prey. They are very quick and willing to hunt humanoids. -->
+  <Bear_BlackBear_Westerado.description>A large omnivorous mammal adapted for temperate and cold climates. Black bears' thick blubber and fur keeps them warm in winter.
+
+While their usual diet consists of fish, berries, honey, and scavenged meat, the black bear is capable of using its massive strength and deadly claws to kill live prey. They are very quick and willing to hunt humanoids.</Bear_BlackBear_Westerado.description>
+  <!-- EN: bear meat -->
+  <Bear_BlackBear_Westerado.race.meatLabel>bear meat</Bear_BlackBear_Westerado.race.meatLabel>
+  <!-- EN: left claw -->
+  <Bear_BlackBear_Westerado.tools.left_claw.label>left claw</Bear_BlackBear_Westerado.tools.left_claw.label>
+  <!-- EN: right claw -->
+  <Bear_BlackBear_Westerado.tools.right_claw.label>right claw</Bear_BlackBear_Westerado.tools.right_claw.label>
+  <!-- EN: head -->
+  <Bear_BlackBear_Westerado.tools.head.label>head</Bear_BlackBear_Westerado.tools.head.label>
+</LanguageData>

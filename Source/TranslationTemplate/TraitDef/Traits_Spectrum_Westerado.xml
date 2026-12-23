@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: blood of Harlow -->
+  <DeadEyeTraits_Westerado.degreeDatas.blood_of_Harlow.label>blood of Harlow</DeadEyeTraits_Westerado.degreeDatas.blood_of_Harlow.label>
+  <!-- EN: [PAWN_nameDef] is a descendant of the legendary 'Harlow', which greatly predisposes [PAWN_objective] to firearms. -->
+  <DeadEyeTraits_Westerado.degreeDatas.blood_of_Harlow.description>[PAWN_nameDef] is a descendant of the legendary 'Harlow', which greatly predisposes [PAWN_objective] to firearms.</DeadEyeTraits_Westerado.degreeDatas.blood_of_Harlow.description>
+  <!-- EN: dead eye -->
+  <DeadEyeTraits_Westerado.degreeDatas.dead_eye.label>dead eye</DeadEyeTraits_Westerado.degreeDatas.dead_eye.label>
+  <!-- EN: [PAWN_nameDef] has a dead eye. This, apparently, increases firearm skills. -->
+  <DeadEyeTraits_Westerado.degreeDatas.dead_eye.description>[PAWN_nameDef] has a dead eye. This, apparently, increases firearm skills.</DeadEyeTraits_Westerado.degreeDatas.dead_eye.description>
+  <!-- EN: good -->
+  <DollarTrilogyTraits_Westerado.degreeDatas.good.label>good</DollarTrilogyTraits_Westerado.degreeDatas.good.label>
+  <!-- EN: [PAWN_nameDef] was born with a pretty face, and a fast gun-hand. -->
+  <DollarTrilogyTraits_Westerado.degreeDatas.good.description>[PAWN_nameDef] was born with a pretty face, and a fast gun-hand.</DollarTrilogyTraits_Westerado.degreeDatas.good.description>
+  <!-- EN: bad -->
+  <DollarTrilogyTraits_Westerado.degreeDatas.bad.label>bad</DollarTrilogyTraits_Westerado.degreeDatas.bad.label>
+  <!-- EN: [PAWN_nameDef] is just a generally bad person. This subtly repels others during social interactions. -->
+  <DollarTrilogyTraits_Westerado.degreeDatas.bad.description>[PAWN_nameDef] is just a generally bad person. This subtly repels others during social interactions.</DollarTrilogyTraits_Westerado.degreeDatas.bad.description>
+  <!-- EN: ugly -->
+  <DollarTrilogyTraits_Westerado.degreeDatas.ugly.label>ugly</DollarTrilogyTraits_Westerado.degreeDatas.ugly.label>
+  <!-- EN: [PAWN_nameDef] is ugly. More so in character than looks, but also looks. Lazy, quick to anger, deceptive, and gluttonous are all descriptions that would befit [PAWN_objective]. -->
+  <DollarTrilogyTraits_Westerado.degreeDatas.ugly.description>[PAWN_nameDef] is ugly. More so in character than looks, but also looks. Lazy, quick to anger, deceptive, and gluttonous are all descriptions that would befit [PAWN_objective].</DollarTrilogyTraits_Westerado.degreeDatas.ugly.description>
+</LanguageData>

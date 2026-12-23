@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name->[tribalworld] [political_union_firstnation]</li>
+    <li>r_name->The [tribalworld] [political_union_firstnation]</li>
+    <li>r_name->The [FirstNationColour_Westerado] [TerrainFeature] [political_union_firstnation]</li>
+    <li>r_name->[political_union_firstnation] of [WordFirstNation_Westerado]</li>
+    <li>r_name->The [FirstNationColour_Westerado] [Animal] [WordTribal]</li>
+    <li>r_name->[WordFirstNation_Westerado] [political_union_firstnation]</li>
+  -->
+  <NamerFactionFirstNation_Westerado.rulePack.rulesStrings>
+    <li>r_name->[tribalworld] [political_union_firstnation]</li>
+    <li>r_name->The [tribalworld] [political_union_firstnation]</li>
+    <li>r_name->The [FirstNationColour_Westerado] [TerrainFeature] [political_union_firstnation]</li>
+    <li>r_name->[political_union_firstnation] of [WordFirstNation_Westerado]</li>
+    <li>r_name->The [FirstNationColour_Westerado] [Animal] [WordTribal]</li>
+    <li>r_name->[WordFirstNation_Westerado] [political_union_firstnation]</li>
+  </NamerFactionFirstNation_Westerado.rulePack.rulesStrings>
+  <!-- EN:
+    <li>r_name(p=2)->[WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [TerrainFeature]</li>
+    <li>r_name->[WordFirstNation_Westerado] [TerrainFeature]</li>
+  -->
+  <NamerSettlementFirstNation_Westerado.rulePack.rulesStrings>
+    <li>r_name(p=2)->[WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [TerrainFeature]</li>
+    <li>r_name->[WordFirstNation_Westerado] [TerrainFeature]</li>
+  </NamerSettlementFirstNation_Westerado.rulePack.rulesStrings>
+</LanguageData>

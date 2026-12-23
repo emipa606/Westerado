@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>r_name(p=2)->[WordFirstNation_Westerado] [WordFirstNation_Westerado]</li>
+    <li>r_name->[WordFirstNation_Westerado] '[AnimalBadass]' [WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [WordFirstNation_Westerado]</li>
+    <li>r_name->[WordFirstNation_Westerado] [Animal]</li>
+    <li>r_name->[Animal] [WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [Animal]</li>
+    <li>r_name->[FirstNationColor_Westerado] [FirstNationNameZ_Westerado]</li>
+    <li>r_name(p=2)->[FirstNationNameZ_Westerado]</li>
+    <li>r_name->Little [FirstNation_NameItems_Westerado]</li>
+  -->
+  <NamerPersonFirstNation_Westerado.rulePack.rulesStrings>
+    <li>r_name(p=2)->[WordFirstNation_Westerado] [WordFirstNation_Westerado]</li>
+    <li>r_name->[WordFirstNation_Westerado] '[AnimalBadass]' [WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [WordFirstNation_Westerado]</li>
+    <li>r_name->[WordFirstNation_Westerado] [Animal]</li>
+    <li>r_name->[Animal] [WordFirstNation_Westerado]</li>
+    <li>r_name->[FirstNationColour_Westerado] [Animal]</li>
+    <li>r_name->[FirstNationColor_Westerado] [FirstNationNameZ_Westerado]</li>
+    <li>r_name(p=2)->[FirstNationNameZ_Westerado]</li>
+    <li>r_name->Little [FirstNation_NameItems_Westerado]</li>
+  </NamerPersonFirstNation_Westerado.rulePack.rulesStrings>
+</LanguageData>

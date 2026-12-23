@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: New Frontier -->
+  <PlayerColony_Westerado.label>New Frontier</PlayerColony_Westerado.label>
+  <!-- EN: Your own community. -->
+  <PlayerColony_Westerado.description>Your own community.</PlayerColony_Westerado.description>
+  <!-- EN: leader -->
+  <PlayerColony_Westerado.leaderTitle>leader</PlayerColony_Westerado.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <PlayerColony_Westerado.messageDefendersAttacking>{0} from {1} are attacking your {2}.</PlayerColony_Westerado.messageDefendersAttacking>
+  <!-- EN: frontiersman -->
+  <PlayerColony_Westerado.pawnSingular>frontiersman</PlayerColony_Westerado.pawnSingular>
+  <!-- EN: frontiersmen -->
+  <PlayerColony_Westerado.pawnsPlural>frontiersmen</PlayerColony_Westerado.pawnsPlural>
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RulePackDef[defName="GlobalUtility"]/rulePack/rulesFiles</xpath>
+    <value>
+      <li>alexjones_westerado->Words/Nouns/AlexJones_Westerado</li>
+      <li>apparel_westerado->Words/Nouns/Apparel_Westerado</li>
+      <li>combat_westerado->Words/Verbs/Combat_Westerado</li>
+      <li>combat_navy_westerado->Words/Verbs/Combat_Navy_Westerado</li>
+      <li>community_westerado->Words/Nouns/Communities_Westerado</li>
+      <li>flowers_westerado->Words/Nouns/Flowers_Westerado</li>
+      <li>noble_metals_westerado->Words/Nouns/Noble_Metals_Westerado</li>
+      <li>outlander_westerado->Words/Nouns/People_Outlanders_Westerado</li>
+      <li>ship_westerado->Words/Nouns/Ships_Westerado</li>
+      <li>timeofday_westerado->Words/Nouns/Time_of_Day_Westerado</li>
+      <li>weapon_westerado->Words/Nouns/Weapons_Westerado</li>
+      <li>weather_westerado->Words/Nouns/Weather_Westerado</li>
+      <li>weather_ocean_westerado->Words/Nouns/Weather_Ocean_Westerado</li>
+      <li>Enemy_Westerado->Words/Nouns/Enemies_Westerado</li>
+    </value>
+  </Operation>
+</Patch>

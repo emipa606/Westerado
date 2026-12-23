@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: cook meals at campfire -->
+  <DoBillsCookCampfireLarge.label>cook meals at campfire</DoBillsCookCampfireLarge.label>
+  <!-- EN: cooking at -->
+  <DoBillsCookCampfireLarge.gerund>cooking at</DoBillsCookCampfireLarge.gerund>
+  <!-- EN: cook -->
+  <DoBillsCookCampfireLarge.verb>cook</DoBillsCookCampfireLarge.verb>
+  <!-- EN: pan for gold -->
+  <DoBillsGoldPanning.label>pan for gold</DoBillsGoldPanning.label>
+  <!-- EN: panning at -->
+  <DoBillsGoldPanning.gerund>panning at</DoBillsGoldPanning.gerund>
+  <!-- EN: pan -->
+  <DoBillsGoldPanning.verb>pan</DoBillsGoldPanning.verb>
+  <!-- EN: do bills at campfire -->
+  <DoBillsHaulCampfireLarge.label>do bills at campfire</DoBillsHaulCampfireLarge.label>
+  <!-- EN: working at -->
+  <DoBillsHaulCampfireLarge.gerund>working at</DoBillsHaulCampfireLarge.gerund>
+  <!-- EN: work at -->
+  <DoBillsHaulCampfireLarge.verb>work at</DoBillsHaulCampfireLarge.verb>
+</LanguageData>

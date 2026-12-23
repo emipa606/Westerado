@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: dynamite stick -->
+  <Proj_GrenadeDynamite_Westerado.label>dynamite stick</Proj_GrenadeDynamite_Westerado.label>
+  <!-- EN: dynamite bundle -->
+  <Proj_GrenadeDynamiteBundle_Westerado.label>dynamite bundle</Proj_GrenadeDynamiteBundle_Westerado.label>
+  <!-- EN: dynamite stick -->
+  <Weapon_GrenadeDynamite_Westerado.label>dynamite stick</Weapon_GrenadeDynamite_Westerado.label>
+  <!-- EN: Old-school dynamite stick. They can be thrown a very short distance inaccurately, where they'll explode, damaging anything and anyone nearby. -->
+  <Weapon_GrenadeDynamite_Westerado.description>Old-school dynamite stick. They can be thrown a very short distance inaccurately, where they'll explode, damaging anything and anyone nearby.</Weapon_GrenadeDynamite_Westerado.description>
+  <!-- EN: throw dynamite stick -->
+  <Weapon_GrenadeDynamite_Westerado.verbs.throw_dynamite_stick.label>throw dynamite stick</Weapon_GrenadeDynamite_Westerado.verbs.throw_dynamite_stick.label>
+  <!-- EN: dynamite bundle -->
+  <Weapon_GrenadeDynamiteBundle_Westerado.label>dynamite bundle</Weapon_GrenadeDynamiteBundle_Westerado.label>
+  <!-- EN: Old-school dynamite stick bundle. They can be thrown a very short distance inaccurately, where they'll explode violently, damaging anything and anyone nearby. -->
+  <Weapon_GrenadeDynamiteBundle_Westerado.description>Old-school dynamite stick bundle. They can be thrown a very short distance inaccurately, where they'll explode violently, damaging anything and anyone nearby.</Weapon_GrenadeDynamiteBundle_Westerado.description>
+  <!-- EN: throw dynamite bundle -->
+  <Weapon_GrenadeDynamiteBundle_Westerado.verbs.throw_dynamite_bundle.label>throw dynamite bundle</Weapon_GrenadeDynamiteBundle_Westerado.verbs.throw_dynamite_bundle.label>
+</LanguageData>

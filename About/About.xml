@@ -10,21 +10,61 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>syrchalis.processor.framework</packageId>
-      <displayName>[SYR] Processor Framework</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2633514537</steamWorkshopUrl>
-      <downloadUrl>https://github.com/Syrchalis/ProcessorFramework/releases/latest</downloadUrl>
-    </li>
   </modDependencies>
+  <modDependenciesByVersion>
+    <v1.2>
+      <li>
+        <packageId>syrchalis.processor.framework</packageId>
+        <displayName>[SYR] Processor Framework</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2633514537</steamWorkshopUrl>
+        <downloadUrl>https://github.com/Syrchalis/ProcessorFramework/releases/latest</downloadUrl>
+      </li>
+    </v1.2>
+    <v1.3>
+      <li>
+        <packageId>syrchalis.processor.framework</packageId>
+        <displayName>[SYR] Processor Framework (Deprecated)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3210544395</steamWorkshopUrl>
+      </li>
+    </v1.3>
+    <v1.4>
+      <li>
+        <packageId>syrchalis.processor.framework</packageId>
+        <displayName>[SYR] Processor Framework (Deprecated)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3210544395</steamWorkshopUrl>
+      </li>
+    </v1.4>
+    <v1.5>
+      <li>
+        <packageId>syrchalis.processor.framework</packageId>
+        <displayName>[SYR] Processor Framework (Deprecated)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3210544395</steamWorkshopUrl>
+      </li>
+    </v1.5>
+    <v1.6>
+      <li>
+        <packageId>syrchalis.processor.framework</packageId>
+        <displayName>[SYR] Processor Framework (Deprecated)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3210544395</steamWorkshopUrl>
+      </li>
+    </v1.6>
+    <v1.7>
+      <li>
+        <packageId>syrchalis.processor.framework</packageId>
+        <displayName>[SYR] Processor Framework - Legacy Edition</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3818640415</steamWorkshopUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
   <loadAfter>
     <li>syrchalis.processor.framework</li>
     <li>CETeam.CombatExtended</li>
     <li>syrchalis.traitvalue</li>
   </loadAfter>
-  <description>[img]https://i.imgur.com/buuPQel.png[/img]
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Soyuz, DanRatherman, SpiderCamp, and dismarzeros mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1613533435
 
@@ -52,22 +92,22 @@ Works well with
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2236991059]Westerado The Gun Jesus Revelations (Continued)[/url]
 [/list]
 
-[img]https://i.imgur.com/pufA0kM.png[/img]
+[img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
 	[tr]
-		[td][url=https://dsc.gg/mlie][img]https://i.imgur.com/zdzzBrc.png[/img][/url][/td]
-		[td][url=https://github.com/emipa606/Westerado][img]https://i.imgur.com/kTkpTOE.png[/img][/url][/td]
+		[td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td]
+		[td][url=https://github.com/emipa606/Westerado][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
-        [td][img]https://i.imgur.com/kbYsPSO.png[/img][/td]
-        [td][img]https://i.imgur.com/6KqTKks.png[/img][/td]
+        [td][img]https://img.litet.net/logos/AddMayWork.png[/img][/td]
+        [td][img]https://img.litet.net/logos/UnsafeToRemove.png[/img][/td]
     [/tr]
 [/table]
 	
-[img]https://i.imgur.com/Z4GOv8H.png[/img]
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
 
-[img]https://i.imgur.com/NJgZUDK.png[/img]
+[img]https://img.litet.net/NJgZUDK.png[/img]
 Westerado is designed around vanilla-extension, specifically adding more mid-game weapons, apparel, items and functionality. All done in the already existing western theme in Rimworld.
 
 [h1]Features[/h1]
@@ -88,7 +128,7 @@ More secret stuff!
 
 We're also planning on releasing future content updates!
 
-[img]https://i.imgur.com/1pcYJRI.png[/img]
+[img]https://img.litet.net/1pcYJRI.png[/img]
 Got any questions? Ask them in the [url=https://steamcommunity.com/workshop/filedetails/discussion/1613533435/1744482417434703082/]aptly named Suggestions Thread[/url] and we'll answer them when we can. Got any suggestions? Feel free to post them in the comments, and we'll respond as to the suggestion's feasibility when we can.
 
 [h1]Add-ons and Recommended Mods[/h1]
@@ -106,7 +146,7 @@ We suggest using all the add-ons, but [b]none[/b] of them are [i]required[/i].
     [*][b]Q: Does this remove technology that does not fit the western-theme?[/b] A: No. This is a vanilla-extension mod. This builds onto the vanilla experience, it doesn't remove anything. If you're looking to mod your game to only have western themed things check out Rimworld Westernization Project by JackeryFox and Tamias.
 [/list]
 
-[img]https://i.imgur.com/AoyjZj7.png[/img]
+[img]https://img.litet.net/AoyjZj7.png[/img]
 Soyuz - XML, Artwork
 DanRatherman - Artwork, Sound
 SpiderCamp - Artwork, XML, [url=https://steamcommunity.com/id/SpiderCmp/myworkshopfiles/]Workshop Link[/url]
@@ -123,17 +163,17 @@ If you're looking for something like this but slightly different you can checkou
 [h1]Licensing[/h1]
 All original content (e.g. text, imagery, sounds) in this mod is licensed under the All original content (e.g. text, imagery, sounds) in this mod is licensed under the [url=http://creativecommons.org/licenses/by-sa/4.0/]CC-BY-SA 4.0 license[/url].
 
-[img]https://i.imgur.com/PwoNOj4.png[/img]
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
 [list]
 [*] See if the the error persists if you just have this mod and its requirements active.
 [*] If not, try adding your other mods until it happens again.
-[*] Post your error-log using [url=https://steamcommunity.com/workshop/filedetails/?id=818773962]HugsLib[/url] or the standalone [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Uploader[/url] and command Ctrl+F12
+[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
 [*] For best support, please use the Discord-channel for error-reporting.
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2236973780][img]https://img.shields.io/github/v/release/emipa606/Westerado?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  frontier, western</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2236973780][img]https://img.shields.io/github/v/release/emipa606/Westerado?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | frontier, western</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

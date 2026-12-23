@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: bandana -->
+  <Apparel_Bandana_Westerado.label>bandana</Apparel_Bandana_Westerado.label>
+  <!-- EN: Useful when robbing trains or as protection against the environment. -->
+  <Apparel_Bandana_Westerado.description>Useful when robbing trains or as protection against the environment.</Apparel_Bandana_Westerado.description>
+  <!-- EN: bison war bonnet -->
+  <Apparel_BisonWarBonnetHat_Westerado.label>bison war bonnet</Apparel_BisonWarBonnetHat_Westerado.label>
+  <!-- EN: A beautiful bonnet signifying status. Mainly used in war. -->
+  <Apparel_BisonWarBonnetHat_Westerado.description>A beautiful bonnet signifying status. Mainly used in war.</Apparel_BisonWarBonnetHat_Westerado.description>
+  <!-- EN: flat-brimmed cowboy hat -->
+  <Apparel_FlatBrimmedCowboyHat_Westerado.label>flat-brimmed cowboy hat</Apparel_FlatBrimmedCowboyHat_Westerado.label>
+  <!-- EN: Stylish yet rugged, this hat keeps the sun and rain off - and it gives anyone who wears it a bit of extra charm. It is one of the most important parts of traditional western attire. -->
+  <Apparel_FlatBrimmedCowboyHat_Westerado.description>Stylish yet rugged, this hat keeps the sun and rain off - and it gives anyone who wears it a bit of extra charm. It is one of the most important parts of traditional western attire.</Apparel_FlatBrimmedCowboyHat_Westerado.description>
+  <!-- EN: harlow hat -->
+  <Apparel_HarlowHat_Westerado.label>harlow hat</Apparel_HarlowHat_Westerado.label>
+  <!-- EN: Exceptionally stylish, this hat gives anyone who wears it a bit of extra charm. It is one of the most important parts of snake oil salesman attire. -->
+  <Apparel_HarlowHat_Westerado.description>Exceptionally stylish, this hat gives anyone who wears it a bit of extra charm. It is one of the most important parts of snake oil salesman attire.</Apparel_HarlowHat_Westerado.description>
+  <!-- EN: rebel hat -->
+  <Apparel_RebelHat_Westerado.label>rebel hat</Apparel_RebelHat_Westerado.label>
+  <!-- EN: A slumped grey hat, popular with rebels. -->
+  <Apparel_RebelHat_Westerado.description>A slumped grey hat, popular with rebels.</Apparel_RebelHat_Westerado.description>
+  <!-- EN: rebel officer hat -->
+  <Apparel_RebelOfficerHat_Westerado.label>rebel officer hat</Apparel_RebelOfficerHat_Westerado.label>
+  <!-- EN: A rimmed grey hat, popular with rebel officers. -->
+  <Apparel_RebelOfficerHat_Westerado.description>A rimmed grey hat, popular with rebel officers.</Apparel_RebelOfficerHat_Westerado.description>
+  <!-- EN: round dome hat -->
+  <Apparel_RoundDomeHat_Westerado.label>round dome hat</Apparel_RoundDomeHat_Westerado.label>
+  <!-- EN: A funky-looking hat which makes you impervious to spicy food. -->
+  <Apparel_RoundDomeHat_Westerado.description>A funky-looking hat which makes you impervious to spicy food.</Apparel_RoundDomeHat_Westerado.description>
+  <!-- EN: saggy hat -->
+  <Apparel_SaggyHat_Westerado.label>saggy hat</Apparel_SaggyHat_Westerado.label>
+  <!-- EN: Not very stylish, but cheap. This hat keeps the sun and rain off. -->
+  <Apparel_SaggyHat_Westerado.description>Not very stylish, but cheap. This hat keeps the sun and rain off.</Apparel_SaggyHat_Westerado.description>
+  <!-- EN: single feather bonnet -->
+  <Apparel_SingleFeatherBonnetHat_Westerado.label>single feather bonnet</Apparel_SingleFeatherBonnetHat_Westerado.label>
+  <!-- EN: A beautiful bonnet with a single feather. -->
+  <Apparel_SingleFeatherBonnetHat_Westerado.description>A beautiful bonnet with a single feather.</Apparel_SingleFeatherBonnetHat_Westerado.description>
+  <!-- EN: sombrero -->
+  <Apparel_SombreroHat_Westerado.label>sombrero</Apparel_SombreroHat_Westerado.label>
+  <!-- EN: A funky-looking hat which makes you impervious to spicy food. -->
+  <Apparel_SombreroHat_Westerado.description>A funky-looking hat which makes you impervious to spicy food.</Apparel_SombreroHat_Westerado.description>
+  <!-- EN: ten gallon cowboy hat -->
+  <Apparel_TenGallon_Westerado.label>ten gallon cowboy hat</Apparel_TenGallon_Westerado.label>
+  <!-- EN: Stylish yet rugged, this hat keeps the sun and rain off - and it gives anyone who wears it a bit of extra charm. It is one of the most important parts of traditional western attire. -->
+  <Apparel_TenGallon_Westerado.description>Stylish yet rugged, this hat keeps the sun and rain off - and it gives anyone who wears it a bit of extra charm. It is one of the most important parts of traditional western attire.</Apparel_TenGallon_Westerado.description>
+  <!-- EN: top hat -->
+  <Apparel_TopHat_Westerado.label>top hat</Apparel_TopHat_Westerado.label>
+  <!-- EN: Exceptionally stylish, this hat gives anyone who wears it a bit of extra charm. It is one of the most important parts of snake oil salesman attire. -->
+  <Apparel_TopHat_Westerado.description>Exceptionally stylish, this hat gives anyone who wears it a bit of extra charm. It is one of the most important parts of snake oil salesman attire.</Apparel_TopHat_Westerado.description>
+  <!-- EN: trapper hat -->
+  <Apparel_TrapperHat_Westerado.label>trapper hat</Apparel_TrapperHat_Westerado.label>
+  <!-- EN: A funky-looking hat which insulates versus cold well. -->
+  <Apparel_TrapperHat_Westerado.description>A funky-looking hat which insulates versus cold well.</Apparel_TrapperHat_Westerado.description>
+  <!-- EN: war bonnet -->
+  <Apparel_WarBonnetHat_Westerado.label>war bonnet</Apparel_WarBonnetHat_Westerado.label>
+  <!-- EN: A beautiful bonnet signifying status. Mainly used on the battlefield. -->
+  <Apparel_WarBonnetHat_Westerado.description>A beautiful bonnet signifying status. Mainly used on the battlefield.</Apparel_WarBonnetHat_Westerado.description>
+</LanguageData>

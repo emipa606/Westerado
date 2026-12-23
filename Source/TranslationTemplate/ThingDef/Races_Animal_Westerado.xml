@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: badger -->
+  <Badger_Westerado.label>badger</Badger_Westerado.label>
+  <!-- EN: A small, extremely hardy animal that ranges wide across forests and shrubland. It's not afraid of much and can be quite aggressive. -->
+  <Badger_Westerado.description>A small, extremely hardy animal that ranges wide across forests and shrubland. It's not afraid of much and can be quite aggressive.</Badger_Westerado.description>
+  <!-- EN: left claw -->
+  <Badger_Westerado.tools.left_claw.label>left claw</Badger_Westerado.tools.left_claw.label>
+  <!-- EN: right claw -->
+  <Badger_Westerado.tools.right_claw.label>right claw</Badger_Westerado.tools.right_claw.label>
+  <!-- EN: head -->
+  <Badger_Westerado.tools.head.label>head</Badger_Westerado.tools.head.label>
+  <!-- EN: bison -->
+  <Bison_Westerado.label>bison</Bison_Westerado.label>
+  <!-- EN: A large-sized herding herbivore. Generally peaceful unless disturbed. -->
+  <Bison_Westerado.description>A large-sized herding herbivore. Generally peaceful unless disturbed.</Bison_Westerado.description>
+  <!-- EN: horns -->
+  <Bison_Westerado.tools.horns-0.label>horns</Bison_Westerado.tools.horns-0.label>
+  <!-- EN: horns -->
+  <Bison_Westerado.tools.horns-1.label>horns</Bison_Westerado.tools.horns-1.label>
+  <!-- EN: head -->
+  <Bison_Westerado.tools.head.label>head</Bison_Westerado.tools.head.label>
+  <!-- EN: black donkey -->
+  <BlackDonkey_Westerado.label>black donkey</BlackDonkey_Westerado.label>
+  <!-- EN: A strong, fast donkey. Makes a formidable foe in combat and an excellent companion on the range. -->
+  <BlackDonkey_Westerado.description>A strong, fast donkey. Makes a formidable foe in combat and an excellent companion on the range.</BlackDonkey_Westerado.description>
+  <!-- EN: head -->
+  <BlackDonkey_Westerado.tools.head.label>head</BlackDonkey_Westerado.tools.head.label>
+  <!-- EN: left hoof -->
+  <BlackDonkey_Westerado.tools.left_hoof.label>left hoof</BlackDonkey_Westerado.tools.left_hoof.label>
+  <!-- EN: right hoof -->
+  <BlackDonkey_Westerado.tools.right_hoof.label>right hoof</BlackDonkey_Westerado.tools.right_hoof.label>
+  <!-- EN: brown donkey -->
+  <BrownDonkey_Westerado.label>brown donkey</BrownDonkey_Westerado.label>
+  <!-- EN: A common donkey. Makes a good companion for crossing large swaths of harsh terrain. Can survive off sparse amounts of food. -->
+  <BrownDonkey_Westerado.description>A common donkey. Makes a good companion for crossing large swaths of harsh terrain. Can survive off sparse amounts of food.</BrownDonkey_Westerado.description>
+  <!-- EN: head -->
+  <BrownDonkey_Westerado.tools.head.label>head</BrownDonkey_Westerado.tools.head.label>
+  <!-- EN: left hoof -->
+  <BrownDonkey_Westerado.tools.left_hoof.label>left hoof</BrownDonkey_Westerado.tools.left_hoof.label>
+  <!-- EN: right hoof -->
+  <BrownDonkey_Westerado.tools.right_hoof.label>right hoof</BrownDonkey_Westerado.tools.right_hoof.label>
+  <!-- EN: coyote -->
+  <Coyote_Westerado.label>coyote</Coyote_Westerado.label>
+  <!-- EN: Small wolf-like creatures that hunt in packs. If disturbed in the wild, they are very likely to attack. -->
+  <Coyote_Westerado.description>Small wolf-like creatures that hunt in packs. If disturbed in the wild, they are very likely to attack.</Coyote_Westerado.description>
+  <!-- EN: left claw -->
+  <Coyote_Westerado.tools.left_claw.label>left claw</Coyote_Westerado.tools.left_claw.label>
+  <!-- EN: right claw -->
+  <Coyote_Westerado.tools.right_claw.label>right claw</Coyote_Westerado.tools.right_claw.label>
+  <!-- EN: bite -->
+  <Coyote_Westerado.tools.bite.label>bite</Coyote_Westerado.tools.bite.label>
+  <!-- EN: head -->
+  <Coyote_Westerado.tools.head.label>head</Coyote_Westerado.tools.head.label>
+  <!-- EN: wapiti -->
+  <Elk_Westerado.label>wapiti</Elk_Westerado.label>
+  <!-- EN: A large member of the deer family, well-adapted to life in cold climates. Domesticated wapiti can be milked, but refuse to carry packs. -->
+  <Elk_Westerado.description>A large member of the deer family, well-adapted to life in cold climates. Domesticated wapiti can be milked, but refuse to carry packs.</Elk_Westerado.description>
+  <!-- EN: left hoof -->
+  <Elk_Westerado.tools.left_hoof.label>left hoof</Elk_Westerado.tools.left_hoof.label>
+  <!-- EN: right hoof -->
+  <Elk_Westerado.tools.right_hoof.label>right hoof</Elk_Westerado.tools.right_hoof.label>
+  <!-- EN: head -->
+  <Elk_Westerado.tools.head.label>head</Elk_Westerado.tools.head.label>
+  <!-- EN: gila monster -->
+  <GilaMonster_Westerado.label>gila monster</GilaMonster_Westerado.label>
+  <!-- EN: These medium-sized lizards feed on smaller animals. \n\nDon't let Gila Monsters fool you; their sluggish nature hides quite a dangerous bite. -->
+  <GilaMonster_Westerado.description>These medium-sized lizards feed on smaller animals. 
+
+Don't let Gila Monsters fool you; their sluggish nature hides quite a dangerous bite.</GilaMonster_Westerado.description>
+  <!-- EN: left claw -->
+  <GilaMonster_Westerado.tools.left_claw.label>left claw</GilaMonster_Westerado.tools.left_claw.label>
+  <!-- EN: right claw -->
+  <GilaMonster_Westerado.tools.right_claw.label>right claw</GilaMonster_Westerado.tools.right_claw.label>
+  <!-- EN: bite -->
+  <GilaMonster_Westerado.tools.bite.label>bite</GilaMonster_Westerado.tools.bite.label>
+  <!-- EN: head -->
+  <GilaMonster_Westerado.tools.head.label>head</GilaMonster_Westerado.tools.head.label>
+  <!-- EN: grey donkey -->
+  <GreyDonkey_Westerado.label>grey donkey</GreyDonkey_Westerado.label>
+  <!-- EN: The fastest donkey in the rim. Valued for its quick nature and its beautiful looks. Also quite gluttunous. -->
+  <GreyDonkey_Westerado.description>The fastest donkey in the rim. Valued for its quick nature and its beautiful looks. Also quite gluttunous.</GreyDonkey_Westerado.description>
+  <!-- EN: head -->
+  <GreyDonkey_Westerado.tools.head.label>head</GreyDonkey_Westerado.tools.head.label>
+  <!-- EN: left hoof -->
+  <GreyDonkey_Westerado.tools.left_hoof.label>left hoof</GreyDonkey_Westerado.tools.left_hoof.label>
+  <!-- EN: right hoof -->
+  <GreyDonkey_Westerado.tools.right_hoof.label>right hoof</GreyDonkey_Westerado.tools.right_hoof.label>
+  <!-- EN: moose -->
+  <Moose_Westerado.label>moose</Moose_Westerado.label>
+  <!-- EN: A very large member of the deer family, well-adapted to life in cold climates. Domesticated moose can be milked, but refuse to carry packs. -->
+  <Moose_Westerado.description>A very large member of the deer family, well-adapted to life in cold climates. Domesticated moose can be milked, but refuse to carry packs.</Moose_Westerado.description>
+  <!-- EN: antlers -->
+  <Moose_Westerado.tools.antlers.label>antlers</Moose_Westerado.tools.antlers.label>
+  <!-- EN: left hoof -->
+  <Moose_Westerado.tools.left_hoof.label>left hoof</Moose_Westerado.tools.left_hoof.label>
+  <!-- EN: right hoof -->
+  <Moose_Westerado.tools.right_hoof.label>right hoof</Moose_Westerado.tools.right_hoof.label>
+  <!-- EN: head -->
+  <Moose_Westerado.tools.head.label>head</Moose_Westerado.tools.head.label>
+  <!-- EN: rattlesnake -->
+  <Rattlesnake_Westerado.label>rattlesnake</Rattlesnake_Westerado.label>
+  <!-- EN: A large predatory snake. Rattlesnakes can be highly aggressive if provoked, and their bite injects toxic venom into the victim. -->
+  <Rattlesnake_Westerado.description>A large predatory snake. Rattlesnakes can be highly aggressive if provoked, and their bite injects toxic venom into the victim.</Rattlesnake_Westerado.description>
+  <!-- EN: rattlesnakeflesh -->
+  <Rattlesnake_Westerado.race.meatLabel>rattlesnakeflesh</Rattlesnake_Westerado.race.meatLabel>
+  <!-- EN: venom-fangs -->
+  <Rattlesnake_Westerado.tools.venomfangs.label>venom-fangs</Rattlesnake_Westerado.tools.venomfangs.label>
+  <!-- EN: head -->
+  <Rattlesnake_Westerado.tools.head.label>head</Rattlesnake_Westerado.tools.head.label>
+</LanguageData>

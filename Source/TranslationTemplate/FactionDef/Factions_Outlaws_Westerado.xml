@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: outlaw gang -->
+  <Outlaws_Westerado.label>outlaw gang</Outlaws_Westerado.label>
+  <!-- EN: A gang of outlaws.\n\nOutlaws are groups of loosely tied together men and women. Their main source of income and growth is theft and banditry, but they'll occasionally form communities as well.\n\nThey use various early industrial weapons and dress in typical outlaw fashion; coats and fancy hats. -->
+  <Outlaws_Westerado.description>A gang of outlaws.
+
+Outlaws are groups of loosely tied together men and women. Their main source of income and growth is theft and banditry, but they'll occasionally form communities as well.
+
+They use various early industrial weapons and dress in typical outlaw fashion; coats and fancy hats.</Outlaws_Westerado.description>
+  <!-- EN: honcho -->
+  <Outlaws_Westerado.leaderTitle>honcho</Outlaws_Westerado.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <Outlaws_Westerado.messageDefendersAttacking>{0} from {1} are attacking your {2}.</Outlaws_Westerado.messageDefendersAttacking>
+  <!-- EN: outlaw -->
+  <Outlaws_Westerado.pawnSingular>outlaw</Outlaws_Westerado.pawnSingular>
+  <!-- EN: outlaws -->
+  <Outlaws_Westerado.pawnsPlural>outlaws</Outlaws_Westerado.pawnsPlural>
+</LanguageData>

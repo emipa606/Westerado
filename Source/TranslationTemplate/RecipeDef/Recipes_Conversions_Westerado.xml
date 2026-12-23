@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: convert flintlock into percussion pistol -->
+  <ConvertFlintlockToPercussionPistol_Westerado.label>convert flintlock into percussion pistol</ConvertFlintlockToPercussionPistol_Westerado.label>
+  <!-- EN: Change the flintlock action to percussion. -->
+  <ConvertFlintlockToPercussionPistol_Westerado.description>Change the flintlock action to percussion.</ConvertFlintlockToPercussionPistol_Westerado.description>
+  <!-- EN: Converting flintlock into percussion pistol. -->
+  <ConvertFlintlockToPercussionPistol_Westerado.jobString>Converting flintlock into percussion pistol.</ConvertFlintlockToPercussionPistol_Westerado.jobString>
+  <!-- EN: convert musket into percussion rifle -->
+  <ConvertMusketToPercussionRifle_Westerado.label>convert musket into percussion rifle</ConvertMusketToPercussionRifle_Westerado.label>
+  <!-- EN: Change the musket action from flintlock to percussion. -->
+  <ConvertMusketToPercussionRifle_Westerado.description>Change the musket action from flintlock to percussion.</ConvertMusketToPercussionRifle_Westerado.description>
+  <!-- EN: Converting musket rifle into percussion rifle. -->
+  <ConvertMusketToPercussionRifle_Westerado.jobString>Converting musket rifle into percussion rifle.</ConvertMusketToPercussionRifle_Westerado.jobString>
+</LanguageData>

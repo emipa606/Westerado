@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN:
+    <li>WordFirstNation_Westerado(p=3)->[WordFirstNationFile_Westerado]</li>
+    <li>WordFirstNation_Westerado(p=3)->[FNSyl_Westerado][FNSyl_Westerado]</li>
+    <li>WordFirstNation_Westerado(p=2)->[FNSyl_Westerado][FNSyl_Westerado][FNSyl_Westerado]</li>
+    <li>WordFirstNation_Westerado->[FNSyl_Westerado][FNSyl_Westerado][FNSyl_Westerado][FNSyl_Westerado]</li>
+  -->
+  <FirstNationWordUtility_Westerado.rulePack.rulesStrings>
+    <li>WordFirstNation_Westerado(p=3)->[WordFirstNationFile_Westerado]</li>
+    <li>WordFirstNation_Westerado(p=3)->[FNSyl_Westerado][FNSyl_Westerado]</li>
+    <li>WordFirstNation_Westerado(p=2)->[FNSyl_Westerado][FNSyl_Westerado][FNSyl_Westerado]</li>
+    <li>WordFirstNation_Westerado->[FNSyl_Westerado][FNSyl_Westerado][FNSyl_Westerado][FNSyl_Westerado]</li>
+  </FirstNationWordUtility_Westerado.rulePack.rulesStrings>
+</LanguageData>

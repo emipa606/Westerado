@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: palisade -->
+  <Palisade_Westerado.label>palisade</Palisade_Westerado.label>
+  <!-- EN: An impassable palisade. Incapable of holding up a roof. -->
+  <Palisade_Westerado.description>An impassable palisade. Incapable of holding up a roof.</Palisade_Westerado.description>
+  <!-- EN: saloon door -->
+  <SaloonDoor_Westerado.label>saloon door</SaloonDoor_Westerado.label>
+  <!-- EN: Divides rooms. Simple doors must be manually opened, which slows people down. The amount of slowdown depends on what the door is made of. Can't hold a roof. -->
+  <SaloonDoor_Westerado.description>Divides rooms. Simple doors must be manually opened, which slows people down. The amount of slowdown depends on what the door is made of. Can't hold a roof.</SaloonDoor_Westerado.description>
+</LanguageData>

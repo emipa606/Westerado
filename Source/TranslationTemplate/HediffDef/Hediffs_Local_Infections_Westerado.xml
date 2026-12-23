@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: dysentery -->
+  <Dysentery_Westerado.label>dysentery</Dysentery_Westerado.label>
+  <!-- EN: dysentery -->
+  <Dysentery_Westerado.description>dysentery</Dysentery_Westerado.description>
+  <!-- EN: mild pain -->
+  <Dysentery_Westerado.stages.mild_pain.label>mild pain</Dysentery_Westerado.stages.mild_pain.label>
+  <!-- EN: intense pain -->
+  <Dysentery_Westerado.stages.intense_pain.label>intense pain</Dysentery_Westerado.stages.intense_pain.label>
+  <!-- EN: gila monster venom -->
+  <GilaMonsterVenom_Westerado.label>gila monster venom</GilaMonsterVenom_Westerado.label>
+  <!-- EN: gila monster venom -->
+  <GilaMonsterVenom_Westerado.description>gila monster venom</GilaMonsterVenom_Westerado.description>
+  <!-- EN: initial -->
+  <GilaMonsterVenom_Westerado.stages.initial-0.label>initial</GilaMonsterVenom_Westerado.stages.initial-0.label>
+  <!-- EN: initial -->
+  <GilaMonsterVenom_Westerado.stages.initial-1.label>initial</GilaMonsterVenom_Westerado.stages.initial-1.label>
+  <!-- EN: minor -->
+  <GilaMonsterVenom_Westerado.stages.minor.label>minor</GilaMonsterVenom_Westerado.stages.minor.label>
+  <!-- EN: moderate -->
+  <GilaMonsterVenom_Westerado.stages.moderate.label>moderate</GilaMonsterVenom_Westerado.stages.moderate.label>
+  <!-- EN: serious -->
+  <GilaMonsterVenom_Westerado.stages.serious.label>serious</GilaMonsterVenom_Westerado.stages.serious.label>
+  <!-- EN: extreme -->
+  <GilaMonsterVenom_Westerado.stages.extreme.label>extreme</GilaMonsterVenom_Westerado.stages.extreme.label>
+</LanguageData>

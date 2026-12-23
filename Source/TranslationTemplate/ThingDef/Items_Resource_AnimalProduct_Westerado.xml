@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: gila monster egg (fert.) -->
+  <EggGilaMonsterFertilized_Westerado.label>gila monster egg (fert.)</EggGilaMonsterFertilized_Westerado.label>
+  <!-- EN: A fertilized gila monster egg. If all goes well, it should hatch into a baby gila monster. It can be eaten raw, but it's much better cooked. -->
+  <EggGilaMonsterFertilized_Westerado.description>A fertilized gila monster egg. If all goes well, it should hatch into a baby gila monster. It can be eaten raw, but it's much better cooked.</EggGilaMonsterFertilized_Westerado.description>
+  <!-- EN: gila monster egg (unfert.) -->
+  <EggGilaMonsterUnFertilized_Westerado.label>gila monster egg (unfert.)</EggGilaMonsterUnFertilized_Westerado.label>
+  <!-- EN: An unfertilized gila monster egg. It can be eaten raw, but it's much better cooked. -->
+  <EggGilaMonsterUnFertilized_Westerado.description>An unfertilized gila monster egg. It can be eaten raw, but it's much better cooked.</EggGilaMonsterUnFertilized_Westerado.description>
+</LanguageData>

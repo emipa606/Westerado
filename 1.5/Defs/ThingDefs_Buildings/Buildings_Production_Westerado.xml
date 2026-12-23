@@ -40,8 +40,8 @@
       <ai_chillDestination>false</ai_chillDestination>
     </building>
     <comps>
-      <li>
-        <compClass>CompReportWorkSpeed</compClass>
+      <li Class="CompProperties_ReportWorkSpeed">
+        <workSpeedStat>WorkTableWorkSpeedFactor</workSpeedStat>
       </li>
     </comps>
     <terrainAffordanceNeeded>

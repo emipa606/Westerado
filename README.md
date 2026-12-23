@@ -1,6 +1,6 @@
 # [Westerado (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2236973780)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Soyuz, DanRatherman, SpiderCamp, and dismarzeros mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1613533435
@@ -31,11 +31,11 @@ Works well with
 
 
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
-![Image](https://i.imgur.com/NJgZUDK.png)
+![Image](https://img.litet.net/NJgZUDK.png)
 
 Westerado is designed around vanilla-extension, specifically adding more mid-game weapons, apparel, items and functionality. All done in the already existing western theme in Rimworld.
 
@@ -58,7 +58,7 @@ More secret stuff!
 
 We're also planning on releasing future content updates!
 
-![Image](https://i.imgur.com/1pcYJRI.png)
+![Image](https://img.litet.net/1pcYJRI.png)
 
 Got any questions? Ask them in the [aptly named Suggestions Thread](https://steamcommunity.com/workshop/filedetails/discussion/1613533435/1744482417434703082/) and we'll answer them when we can. Got any suggestions? Feel free to post them in the comments, and we'll respond as to the suggestion's feasibility when we can.
 
@@ -83,7 +83,7 @@ We suggest using all the add-ons, but **none** of them are *required*.
 
 
 
-![Image](https://i.imgur.com/AoyjZj7.png)
+![Image](https://img.litet.net/AoyjZj7.png)
 
 Soyuz - XML, Artwork
 DanRatherman - Artwork, Sound
@@ -102,13 +102,13 @@ If you're looking for something like this but slightly different you can checkou
 
 All original content (e.g. text, imagery, sounds) in this mod is licensed under the All original content (e.g. text, imagery, sounds) in this mod is licensed under the [CC-BY-SA 4.0 license](http://creativecommons.org/licenses/by-sa/4.0/).
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -116,4 +116,4 @@ All original content (e.g. text, imagery, sounds) in this mod is licensed under 
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/Westerado?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2236973780) | tags:  frontier, western
+[![Image](https://img.shields.io/github/v/release/emipa606/Westerado?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2236973780) | frontier, western

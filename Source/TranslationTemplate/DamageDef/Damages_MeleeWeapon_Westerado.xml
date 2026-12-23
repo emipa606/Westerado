@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: venom bite -->
+  <GilaMonsterVenomBite_Westerado.label>venom bite</GilaMonsterVenomBite_Westerado.label>
+  <!-- EN: {0} has been bitten to death. -->
+  <GilaMonsterVenomBite_Westerado.deathMessage>{0} has been bitten to death.</GilaMonsterVenomBite_Westerado.deathMessage>
+</LanguageData>

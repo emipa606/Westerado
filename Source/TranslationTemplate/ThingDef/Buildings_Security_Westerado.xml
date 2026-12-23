@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: 12-pound cannon -->
+  <Artillery_Cannon_Westerado.label>12-pound cannon</Artillery_Cannon_Westerado.label>
+  <!-- EN: Cannon. Lobs cannonballs towards the enemy. Somewhat inaccurate with decent range. -->
+  <Artillery_Cannon_Westerado.description>Cannon. Lobs cannonballs towards the enemy. Somewhat inaccurate with decent range.</Artillery_Cannon_Westerado.description>
+  <!-- EN: 12-pound cannon -->
+  <Artillery_Cannon_Westerado.verbs.Verb_Shoot.label>12-pound cannon</Artillery_Cannon_Westerado.verbs.Verb_Shoot.label>
+  <!-- EN: bear trap -->
+  <TrapBearTrap_Westerado.label>bear trap</TrapBearTrap_Westerado.label>
+  <!-- EN: Jaws of death held away from snapping by a delicate trigger. When the victim disturbs the trigger, the jaws snap together and hurt the victim. -->
+  <TrapBearTrap_Westerado.description>Jaws of death held away from snapping by a delicate trigger. When the victim disturbs the trigger, the jaws snap together and hurt the victim.</TrapBearTrap_Westerado.description>
+  <!-- EN: 12-pound cannon -->
+  <Turret_Cannon_Westerado.label>12-pound cannon</Turret_Cannon_Westerado.label>
+  <!-- EN: A manned 12-pound cannon that launches cannonballs. While it can inflict devastating damage, the cannon's need for direct line of fire makes it more useful for attacking groups of enemies in the field than large fortifications. -->
+  <Turret_Cannon_Westerado.description>A manned 12-pound cannon that launches cannonballs. While it can inflict devastating damage, the cannon's need for direct line of fire makes it more useful for attacking groups of enemies in the field than large fortifications.</Turret_Cannon_Westerado.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: dysentery -->
+  <Disease_Dysentery_Westerado.label>dysentery</Disease_Dysentery_Westerado.label>
+  <!-- EN: Disease (dysentery) -->
+  <Disease_Dysentery_Westerado.letterLabel>Disease (dysentery)</Disease_Dysentery_Westerado.letterLabel>
+  <!-- EN: {0} of your {1} have gotten sick from {2}.\n\nEnsure you have a medical bed and a doctor. Make sure that they get proper treatment and spend as much time in bed as possible.\n\nThe following {1} have gotten sick -->
+  <Disease_Dysentery_Westerado.letterText>{0} of your {1} have gotten sick from {2}.
+
+Ensure you have a medical bed and a doctor. Make sure that they get proper treatment and spend as much time in bed as possible.
+
+The following {1} have gotten sick</Disease_Dysentery_Westerado.letterText>
+</LanguageData>

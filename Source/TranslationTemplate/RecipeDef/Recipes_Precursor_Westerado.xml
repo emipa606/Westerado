@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: make moonshine mash -->
+  <MakeMoonshineMash_Westerado.label>make moonshine mash</MakeMoonshineMash_Westerado.label>
+  <!-- EN: Make mash from corn and rye. -->
+  <MakeMoonshineMash_Westerado.description>Make mash from corn and rye.</MakeMoonshineMash_Westerado.description>
+  <!-- EN: Making moonshine mash. -->
+  <MakeMoonshineMash_Westerado.jobString>Making moonshine mash.</MakeMoonshineMash_Westerado.jobString>
+  <!-- EN: make rye mash -->
+  <MakeRyeMash_Westerado.label>make rye mash</MakeRyeMash_Westerado.label>
+  <!-- EN: Make rice mash for brewing saki. -->
+  <MakeRyeMash_Westerado.description>Make rice mash for brewing saki.</MakeRyeMash_Westerado.description>
+  <!-- EN: Making rice mash. -->
+  <MakeRyeMash_Westerado.jobString>Making rice mash.</MakeRyeMash_Westerado.jobString>
+  <!-- EN: make schnapps mash -->
+  <MakeSchnappsMash_Westerado.label>make schnapps mash</MakeSchnappsMash_Westerado.label>
+  <!-- EN: Make mash from potatoes. -->
+  <MakeSchnappsMash_Westerado.description>Make mash from potatoes.</MakeSchnappsMash_Westerado.description>
+  <!-- EN: Making schnapps mash. -->
+  <MakeSchnappsMash_Westerado.jobString>Making schnapps mash.</MakeSchnappsMash_Westerado.jobString>
+</LanguageData>

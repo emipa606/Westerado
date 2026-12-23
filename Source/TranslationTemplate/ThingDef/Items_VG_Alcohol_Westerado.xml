@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: moonshine -->
+  <Moonshine_Westerado.label>moonshine</Moonshine_Westerado.label>
+  <!-- EN: Robbaz' Moonshine. May require dental appointments after ingestion. -->
+  <Moonshine_Westerado.description>Robbaz' Moonshine. May require dental appointments after ingestion.</Moonshine_Westerado.description>
+  <!-- EN: Drink {0} -->
+  <Moonshine_Westerado.ingestible.ingestCommandString>Drink {0}</Moonshine_Westerado.ingestible.ingestCommandString>
+  <!-- EN: Drinking {0}. -->
+  <Moonshine_Westerado.ingestible.ingestReportString>Drinking {0}.</Moonshine_Westerado.ingestible.ingestReportString>
+  <!-- EN: bottle -->
+  <Moonshine_Westerado.tools.bottle.label>bottle</Moonshine_Westerado.tools.bottle.label>
+  <!-- EN: neck -->
+  <Moonshine_Westerado.tools.neck.label>neck</Moonshine_Westerado.tools.neck.label>
+  <!-- EN: rye whiskey -->
+  <RyeWhiskey_Westerado.label>rye whiskey</RyeWhiskey_Westerado.label>
+  <!-- EN: Ratherwoman's Rye whiskey is a malty alcohol made from rye. -->
+  <RyeWhiskey_Westerado.description>Ratherwoman's Rye whiskey is a malty alcohol made from rye.</RyeWhiskey_Westerado.description>
+  <!-- EN: Drink {0} -->
+  <RyeWhiskey_Westerado.ingestible.ingestCommandString>Drink {0}</RyeWhiskey_Westerado.ingestible.ingestCommandString>
+  <!-- EN: Drinking {0}. -->
+  <RyeWhiskey_Westerado.ingestible.ingestReportString>Drinking {0}.</RyeWhiskey_Westerado.ingestible.ingestReportString>
+  <!-- EN: bottle -->
+  <RyeWhiskey_Westerado.tools.bottle.label>bottle</RyeWhiskey_Westerado.tools.bottle.label>
+  <!-- EN: neck -->
+  <RyeWhiskey_Westerado.tools.neck.label>neck</RyeWhiskey_Westerado.tools.neck.label>
+  <!-- EN: schnapps -->
+  <Schnapps_Westerado.label>schnapps</Schnapps_Westerado.label>
+  <!-- EN: Dragory's Schnapps. Simple, yet delicious. -->
+  <Schnapps_Westerado.description>Dragory's Schnapps. Simple, yet delicious.</Schnapps_Westerado.description>
+  <!-- EN: Drink {0} -->
+  <Schnapps_Westerado.ingestible.ingestCommandString>Drink {0}</Schnapps_Westerado.ingestible.ingestCommandString>
+  <!-- EN: Drinking {0}. -->
+  <Schnapps_Westerado.ingestible.ingestReportString>Drinking {0}.</Schnapps_Westerado.ingestible.ingestReportString>
+  <!-- EN: bottle -->
+  <Schnapps_Westerado.tools.bottle.label>bottle</Schnapps_Westerado.tools.bottle.label>
+  <!-- EN: neck -->
+  <Schnapps_Westerado.tools.neck.label>neck</Schnapps_Westerado.tools.neck.label>
+</LanguageData>

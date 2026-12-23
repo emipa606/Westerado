@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: undistilled moonshine -->
+  <MoonshineMash_Westerado.label>undistilled moonshine</MoonshineMash_Westerado.label>
+  <!-- EN: Mash made from corn and rye. This substance needs to be distilled in a distillery before it becomes drinkable Moonshine. -->
+  <MoonshineMash_Westerado.description>Mash made from corn and rye. This substance needs to be distilled in a distillery before it becomes drinkable Moonshine.</MoonshineMash_Westerado.description>
+  <!-- EN: rye whiskey mash -->
+  <RyeMash_Westererado.label>rye whiskey mash</RyeMash_Westererado.label>
+  <!-- EN: Milled, soaked, and cooked rye. This substance needs to ferment in a fermenting barrel before it becomes drinkable Rye whiskey. -->
+  <RyeMash_Westererado.description>Milled, soaked, and cooked rye. This substance needs to ferment in a fermenting barrel before it becomes drinkable Rye whiskey.</RyeMash_Westererado.description>
+  <!-- EN: undistilled schnapps -->
+  <SchnappsMash_Westerado.label>undistilled schnapps</SchnappsMash_Westerado.label>
+  <!-- EN: Mash made from potatoes. This substance needs to be distilled in a distillery before it becomes drinkable Schnapps. -->
+  <SchnappsMash_Westerado.description>Mash made from potatoes. This substance needs to be distilled in a distillery before it becomes drinkable Schnapps.</SchnappsMash_Westerado.description>
+</LanguageData>
